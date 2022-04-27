@@ -1,0 +1,9 @@
+**Summary**: 
+
+#. python -m venv venv 
+#. pip install sphinx sphinx-autobuild 
+#. sphinx-quickstart docs 
+#. sphinx-autobuild docs docs/_build/html 
+#. MD To reST converter (not recommended) `Universal Document Converter`_
+
+.. _Universal Document Converter: https://pandoc.org/try/
